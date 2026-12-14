@@ -3,11 +3,11 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>TM Tech &amp; AI | Automação, Agentes de IA, Sites, Integrações e Dados</title>
-  <meta name="description" content="TM Tech &amp; AI (TM TEC INFO) — Construímos sob medida o que o seu negócio precisa hoje: automação no WhatsApp, agendamentos, agentes de IA, sites, sistemas web, integrações e BI." />
+  <title>TM Tech &amp; AI | Automação, IA, Sites, Dados &amp; Open-Source Sob Medida</title>
+  <meta name="description" content="TM Tech &amp; AI (TM TEC INFO) — Atendimento 100% remoto para todo o Brasil: automação no WhatsApp, agentes de IA, sites, sistemas web, dados e instalação de softwares open-source do GitHub no servidor da sua empresa." />
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="TM Tech &amp; AI — Automação, IA, Sites, Integrações e Dados Sob Medida" />
-  <meta property="og:description" content="Você conta o que precisa resolver com urgência. Nós desenhamos e colocamos no ar — sem pacote engessado." />
+  <meta property="og:title" content="TM Tech &amp; AI — Automação, IA, Sites, Dados &amp; Open-Source no Seu Servidor" />
+  <meta property="og:description" content="Você diz o que precisa. A gente automatiza, instala e coloca no ar — atendimento 100% remoto para todo o Brasil." />
   <meta property="og:url" content="https://tmtecinfo.github.io/" />
   <meta property="og:image" content="https://tmtecinfo.github.io/assets/og-banner.jpg" />
   <link rel="icon" type="image/jpeg" href="./assets/logo-tm-tech.jpg" />
@@ -100,7 +100,7 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 20px;
+      gap: 16px;
     }
 
     .brand {
@@ -148,9 +148,9 @@
     .nav-links {
       display: flex;
       align-items: center;
-      gap: 24px;
+      gap: 20px;
       color: var(--muted);
-      font-size: 0.9rem;
+      font-size: 0.88rem;
       font-weight: 500;
     }
 
@@ -159,7 +159,37 @@
     .nav-actions {
       display: flex;
       align-items: center;
-      gap: 10px;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+
+    .lang-switch {
+      display: inline-flex;
+      align-items: center;
+      padding: 3px;
+      border-radius: 999px;
+      border: 1px solid var(--border-strong);
+      background: rgba(13, 23, 41, 0.82);
+    }
+
+    .lang-btn {
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.72rem;
+      font-weight: 600;
+      padding: 5px 10px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+
+    .lang-btn:hover { color: var(--text); }
+
+    .lang-btn.active {
+      background: var(--emerald);
+      color: #03150e;
     }
 
     .btn {
@@ -167,13 +197,14 @@
       align-items: center;
       justify-content: center;
       gap: 8px;
-      padding: 10px 18px;
+      padding: 10px 16px;
       border-radius: 999px;
       font-weight: 600;
-      font-size: 0.9rem;
+      font-size: 0.88rem;
       transition: transform 0.16s ease, border-color 0.16s ease, background 0.16s ease;
       cursor: pointer;
       border: 1px solid transparent;
+      white-space: nowrap;
     }
 
     .btn:hover { transform: translateY(-1px); }
@@ -260,7 +291,7 @@
     .meta-strip {
       display: flex;
       flex-wrap: wrap;
-      gap: 16px;
+      gap: 14px;
       color: var(--dim);
       font-family: 'JetBrains Mono', monospace;
       font-size: 0.78rem;
@@ -297,12 +328,12 @@
 
     .pipe-row {
       display: grid;
-      grid-template-columns: 126px 1fr 56px;
+      grid-template-columns: 132px 1fr 78px;
       align-items: center;
       gap: 12px;
       margin-bottom: 11px;
       font-family: 'JetBrains Mono', monospace;
-      font-size: 0.73rem;
+      font-size: 0.72rem;
     }
 
     .pipe-label { color: var(--muted); text-transform: uppercase; letter-spacing: 0.04em; }
@@ -314,9 +345,10 @@
     }
     .pipe-fill { height: 100%; border-radius: 999px; }
     .fill-1 { width: 92%; background: linear-gradient(90deg, var(--emerald), var(--cyan)); }
-    .fill-2 { width: 84%; background: linear-gradient(90deg, var(--cyan), var(--violet)); }
-    .fill-3 { width: 88%; background: linear-gradient(90deg, #f59e0b, var(--emerald)); }
-    .fill-4 { width: 78%; background: linear-gradient(90deg, var(--emerald), #38bdf8); }
+    .fill-2 { width: 88%; background: linear-gradient(90deg, var(--cyan), var(--violet)); }
+    .fill-3 { width: 90%; background: linear-gradient(90deg, var(--violet), var(--emerald)); }
+    .fill-4 { width: 84%; background: linear-gradient(90deg, #f59e0b, var(--emerald)); }
+    .fill-5 { width: 80%; background: linear-gradient(90deg, var(--emerald), #38bdf8); }
     .pipe-tag { text-align: right; color: var(--emerald); }
 
     .console-box {
@@ -361,7 +393,7 @@
     .mini-card strong {
       display: block;
       font-family: 'Space Grotesk', sans-serif;
-      font-size: 1.05rem;
+      font-size: 1.02rem;
       color: var(--text);
     }
 
@@ -390,7 +422,7 @@
     .stat strong {
       display: block;
       font-family: 'Space Grotesk', sans-serif;
-      font-size: 1.9rem;
+      font-size: 1.85rem;
       line-height: 1.1;
       margin-bottom: 6px;
     }
@@ -429,7 +461,7 @@
 
     .sec-head p {
       color: var(--muted);
-      max-width: 54ch;
+      max-width: 56ch;
       font-size: 0.95rem;
     }
 
@@ -471,7 +503,19 @@
       font-size: 0.7rem;
       text-transform: uppercase;
       letter-spacing: 0.05em;
-      margin-bottom: 14px;
+      margin-bottom: 12px;
+    }
+
+    .replaces {
+      display: inline-block;
+      margin-bottom: 10px;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.72rem;
+      color: var(--emerald);
+      background: rgba(53, 224, 161, 0.08);
+      border: 1px solid rgba(53, 224, 161, 0.25);
+      padding: 3px 9px;
+      border-radius: 8px;
     }
 
     .card h3 {
@@ -501,6 +545,25 @@
       font-size: 0.72rem;
     }
 
+    .oss-note {
+      margin-top: 20px;
+      padding: 18px 22px;
+      border-radius: var(--radius);
+      border: 1px solid rgba(56, 189, 248, 0.28);
+      background: linear-gradient(90deg, rgba(53, 224, 161, 0.08), rgba(56, 189, 248, 0.08));
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .oss-note p {
+      color: var(--text);
+      font-size: 0.93rem;
+      max-width: 72ch;
+    }
+
     /* Como Funciona */
     .steps-grid {
       display: grid;
@@ -524,7 +587,7 @@
 
     .tl-item {
       display: grid;
-      grid-template-columns: 150px 1fr;
+      grid-template-columns: 160px 1fr;
       gap: 18px;
       padding: 18px 20px;
       border-radius: var(--radius);
@@ -647,18 +710,21 @@
       box-shadow: 0 12px 28px rgba(53, 224, 161, 0.32);
     }
 
+    @media (max-width: 1040px) {
+      .nav-links { display: none; }
+    }
+
     @media (max-width: 960px) {
       .hero, .contact-wrap { grid-template-columns: 1fr; }
       .grid-3 { grid-template-columns: repeat(2, 1fr); }
       .steps-grid, .stats { grid-template-columns: repeat(2, 1fr); }
-      .nav-links { display: none; }
       .stat { border-bottom: 1px solid var(--border); }
     }
 
     @media (max-width: 620px) {
       .grid-3, .grid-2, .steps-grid, .stats, .tl-item { grid-template-columns: 1fr; }
       .stat { border-right: none; }
-      .pipe-row { grid-template-columns: 96px 1fr 48px; }
+      .pipe-row { grid-template-columns: 102px 1fr 72px; }
       .nav-actions .btn-ghost { display: none; }
     }
   </style>
@@ -672,22 +738,27 @@
         </span>
         <span class="brand-text">
           <strong>TM Tech &amp; AI</strong>
-          <span>Automação · IA · Sites · Dados</span>
+          <span data-i18n="brand_sub">Automação · IA · GitHub · Dados</span>
         </span>
       </a>
 
       <nav class="nav-links">
-        <a href="#solucoes">Soluções</a>
-        <a href="#como-funciona">Como funciona</a>
-        <a href="#ecossistema">Ecossistema</a>
-        <a href="#sobre">Sobre</a>
-        <a href="#contato">Contato</a>
+        <a href="#solucoes" data-i18n="nav_solutions">Soluções</a>
+        <a href="#opensource" data-i18n="nav_oss">Open-Source</a>
+        <a href="#como-funciona" data-i18n="nav_how">Como funciona</a>
+        <a href="#ecossistema" data-i18n="nav_stack">Ecossistema</a>
+        <a href="#sobre" data-i18n="nav_about">Sobre</a>
+        <a href="#contato" data-i18n="nav_contact">Contato</a>
       </nav>
 
       <div class="nav-actions">
+        <div class="lang-switch" role="group" aria-label="Idioma">
+          <button type="button" class="lang-btn active" data-lang="pt" aria-pressed="true">PT</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
         <a class="btn btn-ghost" href="https://www.instagram.com/tmtecinfo/" target="_blank" rel="noopener">Instagram</a>
         <a class="btn btn-ghost" href="https://www.facebook.com/profile.php?id=61596633302588" target="_blank" rel="noopener">Facebook</a>
-        <a class="btn btn-primary" href="https://wa.me/5533998431895?text=Ol%C3%A1%20Thassys%2C%20vim%20pelo%20site%20da%20TM%20Tech%20e%20quero%20conversar%20sobre%20o%20que%20preciso%20aqui." target="_blank" rel="noopener">Falar no WhatsApp</a>
+        <a class="btn btn-primary" data-wa-key="waHeaderText" data-i18n="nav_wa" href="https://wa.me/5533998431895?text=Ol%C3%A1%20Thassys%2C%20vim%20pelo%20site%20da%20TM%20Tech%20e%20quero%20conversar%20sobre%20o%20que%20preciso%20aqui." target="_blank" rel="noopener">Falar no WhatsApp</a>
       </div>
     </div>
   </header>
@@ -696,59 +767,64 @@
     <!-- Hero -->
     <div class="hero">
       <div>
-        <div class="status-pill"><span class="dot"></span> Disponível para novos projetos · Nanuque-MG e Brasil</div>
-        <h1>
+        <div class="status-pill"><span class="dot"></span> <span data-i18n="hero_pill">Disponível para novos projetos · 100% Remoto para todo o Brasil</span></div>
+        <h1 data-i18n-html="hero_title">
           Você diz o que precisa.<br />
           <span class="grad">A gente automatiza e coloca no ar.</span>
         </h1>
-        <p class="lead">
-          Na <strong>TM Tech &amp; AI</strong> usamos o que há de mais moderno em Inteligência Artificial, automação, sites, integrações e engenharia de dados para resolver exatamente o gargalo que hoje faz seu negócio perder tempo ou clientes — com projeto enxuto e sob medida.
+        <p class="lead" data-i18n-html="hero_lead">
+          Na <strong>TM Tech &amp; AI</strong> atendemos empresas de todo o Brasil de forma 100% remota — unindo Inteligência Artificial, automação, sites, dados e a instalação dos <strong>melhores softwares open-source do GitHub</strong> rodando no servidor da sua empresa, com projeto enxuto e sob medida.
         </p>
         <div class="hero-ctas">
-          <a class="btn btn-primary" href="https://wa.me/5533998431895?text=Ol%C3%A1%20Thassys%2C%20quero%20contar%20o%20que%20preciso%20automatizar%20aqui%20na%20minha%20empresa." target="_blank" rel="noopener">Contar o que preciso no WhatsApp</a>
-          <a class="btn btn-ghost" href="#solucoes">Ver o que podemos construir →</a>
+          <a class="btn btn-primary" data-wa-key="waHeroText" data-i18n="hero_cta_primary" href="https://wa.me/5533998431895?text=Ol%C3%A1%20Thassys%2C%20quero%20contar%20o%20que%20preciso%20automatizar%20aqui%20na%20minha%20empresa." target="_blank" rel="noopener">Contar o que preciso no WhatsApp</a>
+          <a class="btn btn-ghost" href="#opensource" data-i18n="hero_cta_secondary">Ver ferramentas GitHub &amp; IA →</a>
         </div>
         <div class="meta-strip">
-          <span>Nanuque-MG &amp; Polo Regional</span>
+          <span data-i18n="meta_1">100% Remoto · Todo o Brasil</span>
           <span>·</span>
-          <span>Atendimento remoto no Brasil</span>
+          <span data-i18n="meta_2">Alternativas Open-Source no Seu Servidor</span>
           <span>·</span>
-          <span>12+ anos em TI, Dados &amp; IA</span>
+          <span data-i18n="meta_3">12+ anos em TI, Dados &amp; IA</span>
         </div>
       </div>
 
       <aside class="console" aria-label="Painel de capacidades TM Tech">
         <div class="console-top">
           <div class="dots"><i></i><i></i><i></i></div>
-          <span>tm-tech-os / solucoes_sob_medida</span>
+          <span data-i18n="console_path">tm-tech-os / remoto_brasil</span>
           <span style="color:var(--emerald);">● ONLINE</span>
         </div>
 
         <div class="pipe-row">
-          <span class="pipe-label">WhatsApp IA 24h</span>
+          <span class="pipe-label" data-i18n="pipe_1">WhatsApp IA 24h</span>
           <span class="pipe-track"><span class="pipe-fill fill-1" style="display:block;"></span></span>
           <span class="pipe-tag">24/7</span>
         </div>
         <div class="pipe-row">
-          <span class="pipe-label">Automações &amp; APIs</span>
+          <span class="pipe-label" data-i18n="pipe_2">Automações &amp; APIs</span>
           <span class="pipe-track"><span class="pipe-fill fill-2" style="display:block;"></span></span>
           <span class="pipe-tag">N8N</span>
         </div>
         <div class="pipe-row">
-          <span class="pipe-label">Sites &amp; Sistemas</span>
+          <span class="pipe-label" data-i18n="pipe_3">Open-Source GitHub</span>
           <span class="pipe-track"><span class="pipe-fill fill-3" style="display:block;"></span></span>
+          <span class="pipe-tag">SELF-HOSTED</span>
+        </div>
+        <div class="pipe-row">
+          <span class="pipe-label" data-i18n="pipe_4">Sites &amp; Sistemas</span>
+          <span class="pipe-track"><span class="pipe-fill fill-4" style="display:block;"></span></span>
           <span class="pipe-tag">WEB</span>
         </div>
         <div class="pipe-row">
-          <span class="pipe-label">Dados &amp; BI</span>
-          <span class="pipe-track"><span class="pipe-fill fill-4" style="display:block;"></span></span>
+          <span class="pipe-label" data-i18n="pipe_5">Dados &amp; BI</span>
+          <span class="pipe-track"><span class="pipe-fill fill-5" style="display:block;"></span></span>
           <span class="pipe-tag">SQL/IA</span>
         </div>
 
         <div class="console-box">
           <div class="console-box-head">
-            <span>DO GARGALO À ENTREGA</span>
-            <strong>Piloto Enxuto</strong>
+            <span data-i18n="console_box_label">DO GARGALO À ENTREGA</span>
+            <strong data-i18n="console_box_strong">Piloto Enxuto</strong>
           </div>
           <svg class="spark" viewBox="0 0 320 48" fill="none" aria-hidden="true">
             <defs>
@@ -764,16 +840,16 @@
 
         <div class="console-mini">
           <div class="mini-card">
-            <strong>WhatsApp</strong>
-            <span>Texto, áudio e foto</span>
+            <strong data-i18n="mini_1_title">Remoto</strong>
+            <span data-i18n="mini_1_sub">Todo o Brasil</span>
           </div>
           <div class="mini-card">
-            <strong>Sob medida</strong>
-            <span>Sem pacote engessado</span>
+            <strong data-i18n="mini_2_title">Self-Hosted</strong>
+            <span data-i18n="mini_2_sub">No servidor da empresa</span>
           </div>
           <div class="mini-card">
-            <strong>12+ anos</strong>
-            <span>Engenharia &amp; Dados</span>
+            <strong data-i18n="mini_3_title">Sob medida</strong>
+            <span data-i18n="mini_3_sub">Sem pacote engessado</span>
           </div>
         </div>
       </aside>
@@ -782,278 +858,344 @@
     <!-- 4-column Stats -->
     <div class="stats">
       <div class="stat">
-        <strong>12+ anos</strong>
-        <span>de experiência real em TI, bancos de dados, BI e automação em operações críticas</span>
+        <strong data-i18n="stat_1_val">12+ anos</strong>
+        <span data-i18n="stat_1_desc">de experiência real em TI, bancos de dados, BI e automação em operações críticas</span>
       </div>
       <div class="stat">
-        <strong>24/7</strong>
-        <span>atendimento inteligente no WhatsApp respondendo texto, áudio e imagem em segundos</span>
+        <strong data-i18n="stat_2_val">100% Remoto</strong>
+        <span data-i18n="stat_2_desc">atendemos empresas de qualquer estado do Brasil com implantação rápida e acompanhamento online</span>
       </div>
       <div class="stat">
-        <strong>Sob medida</strong>
-        <span>construímos o que o seu estabelecimento precisa hoje, do site ao agente de IA</span>
+        <strong data-i18n="stat_3_val">Open-Source</strong>
+        <span data-i18n="stat_3_desc">instalamos alternativas gratuitas do GitHub (PDF, assinatura, CRM, nuvem) no seu próprio servidor</span>
       </div>
       <div class="stat">
-        <strong>Direto</strong>
-        <span>sem intermediários: você conversa direto com quem projeta e coloca para rodar</span>
+        <strong data-i18n="stat_4_val">Direto</strong>
+        <span data-i18n="stat_4_desc">sem intermediários: você conversa direto com quem projeta, configura e coloca para rodar</span>
       </div>
     </div>
 
-    <!-- Soluções (9 frentes sem preços fixos) -->
+    <!-- 01 · Soluções -->
     <section id="solucoes">
       <div class="sec-head">
         <div>
-          <div class="eyebrow">01 · Tudo do universo de automação &amp; IA</div>
-          <h2>O que podemos construir para o seu negócio</h2>
+          <div class="eyebrow" data-i18n="s1_eyebrow">01 · Tudo do universo de automação &amp; IA</div>
+          <h2 data-i18n="s1_title">O que podemos construir para o seu negócio</h2>
         </div>
-        <p>Não vendemos pacote fechado igual para todo mundo. Primeiro entendemos sua rotina — depois montamos exatamente o que resolve sua urgência.</p>
+        <p data-i18n="s1_sub">Não vendemos pacote fechado igual para todo mundo. Primeiro entendemos sua rotina — depois montamos ou implantamos exatamente o que resolve sua urgência.</p>
       </div>
 
       <div class="grid-3">
         <article class="card">
-          <span class="card-badge">Atendimento</span>
-          <h3>Agentes de IA &amp; WhatsApp 24/7</h3>
-          <p>Atendimento humanizado que entende texto, áudio e imagem, responde fora do horário, tira dúvidas e transfere para você no momento certo.</p>
-          <div class="chips"><span class="chip">Evolution API</span><span class="chip">Gemini / LLMs</span><span class="chip">Áudio Nativo</span></div>
+          <span class="card-badge" data-i18n="c1_badge">Atendimento</span>
+          <h3 data-i18n="c1_title">Agentes de IA &amp; WhatsApp 24/7</h3>
+          <p data-i18n="c1_desc">Atendimento humanizado que entende texto, áudio e imagem, responde fora do horário, tira dúvidas e transfere para você no momento certo.</p>
+          <div class="chips"><span class="chip">Evolution API</span><span class="chip">Gemini / LLMs</span><span class="chip" data-i18n="chip_audio">Áudio Nativo</span></div>
         </article>
 
         <article class="card">
-          <span class="card-badge">Agenda</span>
-          <h3>Agendamentos &amp; Lembretes Anti-Falta</h3>
-          <p>Ideal para clínicas, dentistas, estética, oficinas e serviços: consulta horários reais, marca sem conflito e envia lembretes automáticos.</p>
-          <div class="chips"><span class="chip">PostgreSQL</span><span class="chip">Anti-Falta</span><span class="chip">Confirmação</span></div>
+          <span class="card-badge" data-i18n="c2_badge">Servidor Próprio</span>
+          <h3 data-i18n="c2_title">Alternativas Open-Source (GitHub)</h3>
+          <p data-i18n="c2_desc">Encontramos, instalamos e deixamos rodando na sua empresa programas open-source usados no mundo todo: assinatura digital, leitor/editor de PDF, CRM e nuvem.</p>
+          <div class="chips"><span class="chip">DocuSeal</span><span class="chip">Stirling-PDF</span><span class="chip">Docker + HTTPS</span></div>
         </article>
 
         <article class="card">
-          <span class="card-badge">Fluxos</span>
-          <h3>Automações, Integrações &amp; APIs</h3>
-          <p>Ligamos planilhas, formulários, bancos de dados, sistemas internos e alertas no WhatsApp para eliminar trabalho manual repetitivo.</p>
+          <span class="card-badge" data-i18n="c3_badge">Fluxos</span>
+          <h3 data-i18n="c3_title">Automações, Integrações &amp; APIs</h3>
+          <p data-i18n="c3_desc">Ligamos planilhas, formulários, bancos de dados, sistemas internos e alertas no WhatsApp para eliminar trabalho manual repetitivo.</p>
           <div class="chips"><span class="chip">n8n</span><span class="chip">Webhooks</span><span class="chip">Python / Node</span></div>
         </article>
 
         <article class="card">
-          <span class="card-badge">Presença Digital</span>
-          <h3>Sites &amp; Landing Pages Profissionais</h3>
-          <p>Páginas rápidas, modernas e responsivas focadas em transformar visitantes do Google, WhatsApp e redes sociais em pedidos reais.</p>
-          <div class="chips"><span class="chip">SEO Local</span><span class="chip">Alta Conversão</span><span class="chip">WhatsApp Direto</span></div>
+          <span class="card-badge" data-i18n="c4_badge">Presença Digital</span>
+          <h3 data-i18n="c4_title">Sites &amp; Landing Pages Profissionais</h3>
+          <p data-i18n="c4_desc">Páginas rápidas, modernas e responsivas focadas em transformar visitantes do Google, WhatsApp e redes sociais em pedidos reais.</p>
+          <div class="chips"><span class="chip">SEO</span><span class="chip" data-i18n="chip_conv">Alta Conversão</span><span class="chip" data-i18n="chip_wadir">WhatsApp Direto</span></div>
         </article>
 
         <article class="card">
-          <span class="card-badge">Software</span>
-          <h3>Sistemas Web &amp; Ferramentas Internas</h3>
-          <p>Sistemas sob medida para controle de pedidos, orçamentos, estoque, clientes, rotinas financeiras ou portais internos da equipe.</p>
+          <span class="card-badge" data-i18n="c5_badge">Software</span>
+          <h3 data-i18n="c5_title">Sistemas Web &amp; Ferramentas Internas</h3>
+          <p data-i18n="c5_desc">Sistemas sob medida para controle de pedidos, orçamentos, estoque, clientes, rotinas financeiras ou portais internos da equipe.</p>
           <div class="chips"><span class="chip">TypeScript</span><span class="chip">React / Next</span><span class="chip">PostgreSQL</span></div>
         </article>
 
         <article class="card">
-          <span class="card-badge">Analytics</span>
-          <h3>Engenharia de Dados, BI &amp; Dashboards</h3>
-          <p>Organizamos dados espalhados em SQL Server, Oracle, PostgreSQL ou Excel em painéis claros para acompanhar vendas, custos e metas.</p>
-          <div class="chips"><span class="chip">SQL</span><span class="chip">ETL / Python</span><span class="chip">Dashboards</span></div>
+          <span class="card-badge" data-i18n="c6_badge">Analytics</span>
+          <h3 data-i18n="c6_title">Engenharia de Dados, BI &amp; Dashboards</h3>
+          <p data-i18n="c6_desc">Organizamos dados espalhados em SQL Server, Oracle, PostgreSQL ou Excel em painéis claros para acompanhar vendas, custos e metas.</p>
+          <div class="chips"><span class="chip">SQL</span><span class="chip">ETL / Python</span><span class="chip">Metabase / BI</span></div>
         </article>
 
         <article class="card">
-          <span class="card-badge">Equipe</span>
-          <h3>Inbox Unificada &amp; CRM (Chatwoot)</h3>
-          <p>Organize todas as conversas do WhatsApp e redes em um só painel: você acompanha a IA trabalhando e assume a conversa com 1 clique.</p>
-          <div class="chips"><span class="chip">Chatwoot</span><span class="chip">Handoff 1-Clique</span><span class="chip">Histórico</span></div>
+          <span class="card-badge" data-i18n="c7_badge">Equipe</span>
+          <h3 data-i18n="c7_title">Inbox Unificada &amp; CRM (Chatwoot)</h3>
+          <p data-i18n="c7_desc">Organize todas as conversas do WhatsApp, Instagram e Facebook em um só painel: acompanhe a IA trabalhando e assuma com 1 clique.</p>
+          <div class="chips"><span class="chip">Chatwoot</span><span class="chip" data-i18n="chip_handoff">Handoff 1-Clique</span><span class="chip" data-i18n="chip_hist">Histórico</span></div>
         </article>
 
         <article class="card">
-          <span class="card-badge">Captação</span>
-          <h3>Automação de Redes &amp; Prospecção</h3>
-          <p>Respostas automáticas em DM e comentários, captação regional qualificada e fluxos de reativação para clientes inativos.</p>
-          <div class="chips"><span class="chip">Instagram DM</span><span class="chip">Reativação</span><span class="chip">Follow-up</span></div>
+          <span class="card-badge" data-i18n="c8_badge">Captação</span>
+          <h3 data-i18n="c8_title">Automação de Redes &amp; Agenda</h3>
+          <p data-i18n="c8_desc">Respostas automáticas em DM e comentários, agendamentos online sem conflito, lembretes anti-falta e fluxos de reativação de clientes.</p>
+          <div class="chips"><span class="chip">Instagram DM</span><span class="chip">Cal.com</span><span class="chip">Follow-up</span></div>
         </article>
 
         <article class="card">
-          <span class="card-badge">Começo Enxuto</span>
-          <h3>Projeto Piloto Sob Medida</h3>
-          <p>Precisa de algo diferente ou quer começar pequeno? Montamos primeiro um piloto enxuto para provar resultado rápido antes de expandir.</p>
-          <div class="chips"><span class="chip">Entrega Rápida</span><span class="chip">Escopo Enxuto</span><span class="chip">Sob Demanda</span></div>
+          <span class="card-badge" data-i18n="c9_badge">Começo Enxuto</span>
+          <h3 data-i18n="c9_title">Projeto Piloto Sob Medida</h3>
+          <p data-i18n="c9_desc">Precisa de algo diferente ou quer começar pequeno? Montamos primeiro um piloto enxuto para provar resultado rápido antes de expandir.</p>
+          <div class="chips"><span class="chip" data-i18n="chip_fast">Entrega Rápida</span><span class="chip" data-i18n="chip_lean">Escopo Enxuto</span><span class="chip" data-i18n="chip_demand">Sob Demanda</span></div>
         </article>
       </div>
     </section>
 
-    <!-- Como Funciona -->
+    <!-- 02 · Alternativas Open-Source do GitHub -->
+    <section id="opensource">
+      <div class="sec-head">
+        <div>
+          <div class="eyebrow" data-i18n="s2_eyebrow">02 · Alternativas Open-Source (GitHub) · Self-Hosted</div>
+          <h2 data-i18n="s2_title">Principais programas do GitHub instalados rodando na sua empresa</h2>
+        </div>
+        <p data-i18n="s2_sub">Buscamos os repositórios open-source mais usados e baixados do mundo e entregamos rodando no servidor da sua empresa ou VPS privada — sem pagar mensalidade cara por usuário e com os dados 100% seus.</p>
+      </div>
+
+      <div class="grid-3">
+        <article class="card">
+          <span class="card-badge" data-i18n="oss1_badge">Documentos</span>
+          <span class="replaces" data-i18n="oss1_replaces">Substitui DocuSign / Clicksign</span>
+          <h3 data-i18n="oss1_title">Assinatura Digital no Seu Servidor</h3>
+          <p data-i18n="oss1_desc">Crie modelos de contrato, envie links para o cliente assinar pelo celular com trilha de auditoria e guarde tudo na empresa, sem limite de envelopes.</p>
+          <div class="chips"><span class="chip">DocuSeal</span><span class="chip">Documenso</span><span class="chip" data-i18n="chip_audit">Auditoria &amp; PDF</span></div>
+        </article>
+
+        <article class="card">
+          <span class="card-badge" data-i18n="oss2_badge">PDFs &amp; Arquivo</span>
+          <span class="replaces" data-i18n="oss2_replaces">Substitui Adobe Acrobat / iLovePDF</span>
+          <h3 data-i18n="oss2_title">Leitor, Editor &amp; Gestão de PDFs</h3>
+          <p data-i18n="oss2_desc">Portal interno para juntar, dividir, converter, comprimir e pesquisar texto (OCR) em PDFs, contratos e notas fiscais sem subir arquivo sensível para sites de terceiros.</p>
+          <div class="chips"><span class="chip">Stirling-PDF</span><span class="chip">Paperless-ngx</span><span class="chip">OCR Local</span></div>
+        </article>
+
+        <article class="card">
+          <span class="card-badge" data-i18n="oss3_badge">Automação</span>
+          <span class="replaces" data-i18n="oss3_replaces">Substitui Zapier / Make</span>
+          <h3 data-i18n="oss3_title">Automações &amp; Integrações 24/7</h3>
+          <p data-i18n="oss3_desc">Conecte WhatsApp, planilhas, bancos de dados, APIs de pagamento, ERP e agentes de IA rodando no seu servidor sem cobrança por tarefa executada.</p>
+          <div class="chips"><span class="chip">n8n</span><span class="chip">Activepieces</span><span class="chip">Webhooks</span></div>
+        </article>
+
+        <article class="card">
+          <span class="card-badge" data-i18n="oss4_badge">Vendas &amp; Suporte</span>
+          <span class="replaces" data-i18n="oss4_replaces">Substitui Intercom / Pipedrive</span>
+          <h3 data-i18n="oss4_title">Atendimento Unificado &amp; CRM</h3>
+          <p data-i18n="oss4_desc">Caixa de entrada completa para WhatsApp, Instagram, Facebook e e-mail ligada a um CRM moderno para acompanhar funil, equipe e clientes sem taxa por atendente.</p>
+          <div class="chips"><span class="chip">Chatwoot</span><span class="chip">Evolution API</span><span class="chip">Twenty CRM</span></div>
+        </article>
+
+        <article class="card">
+          <span class="card-badge" data-i18n="oss5_badge">Nuvem &amp; Equipe</span>
+          <span class="replaces" data-i18n="oss5_replaces">Substitui Google Drive / Notion</span>
+          <h3 data-i18n="oss5_title">Nuvem Privada, Docs &amp; Acervo</h3>
+          <p data-i18n="oss5_desc">Compartilhamento de pastas com controle de acesso, base de conhecimento interna da equipe e galeria organizada de fotos/vídeos no seu próprio armazenamento.</p>
+          <div class="chips"><span class="chip">Nextcloud</span><span class="chip">Outline</span><span class="chip">Immich</span></div>
+        </article>
+
+        <article class="card">
+          <span class="card-badge" data-i18n="oss6_badge">Gestão &amp; Dados</span>
+          <span class="replaces" data-i18n="oss6_replaces">Substitui Power BI / Airtable / Calendly</span>
+          <h3 data-i18n="oss6_title">BI, Planilhas, Agenda &amp; Alertas</h3>
+          <p data-i18n="oss6_desc">Painéis gerenciais direto do seu banco de dados, tabelas colaborativas estilo planilha, agendamento de horários e monitoramento 24h dos serviços.</p>
+          <div class="chips"><span class="chip">Metabase</span><span class="chip">NocoDB</span><span class="chip">Cal.com</span><span class="chip">Uptime Kuma</span></div>
+        </article>
+      </div>
+
+      <div class="oss-note">
+        <p data-i18n-html="oss_note_text"><strong>Precisa de outra ferramenta?</strong> Pesquisamos o melhor projeto ativo no GitHub para a sua área, subimos em Docker com HTTPS, domínio seguro, usuário da sua equipe e backup automático — e ensinamos a usar.</p>
+        <a class="btn btn-primary" data-wa-key="waOssText" data-i18n="oss_note_cta" href="https://wa.me/5533998431895?text=Ol%C3%A1%20Thassys%2C%20quero%20saber%20sobre%20instala%C3%A7%C3%A3o%20de%20programas%20open-source%20do%20GitHub%20no%20servidor%20da%20minha%20empresa." target="_blank" rel="noopener">Pedir ferramenta open-source</a>
+      </div>
+    </section>
+
+    <!-- 03 · Como Funciona -->
     <section id="como-funciona">
       <div class="sec-head">
         <div>
-          <div class="eyebrow">02 · Sem enrolação</div>
-          <h2>Como trabalhamos juntos</h2>
+          <div class="eyebrow" data-i18n="s3_eyebrow">03 · Sem enrolação</div>
+          <h2 data-i18n="s3_title">Como trabalhamos juntos</h2>
         </div>
-        <p>Você não precisa saber termos técnicos. Basta contar onde o atendimento ou a operação está travando hoje.</p>
+        <p data-i18n="s3_sub">Você não precisa saber termos técnicos. Basta contar onde o atendimento ou a operação está travando hoje.</p>
       </div>
 
       <div class="steps-grid">
         <div class="card">
-          <span class="step-num">PASSO 01</span>
-          <h3>Você conta a urgência</h3>
-          <p>Conversamos no WhatsApp sobre o que está tomando mais tempo ou fazendo você perder clientes no momento.</p>
+          <span class="step-num" data-i18n="st1_num">PASSO 01</span>
+          <h3 data-i18n="st1_title">Você conta a urgência</h3>
+          <p data-i18n="st1_desc">Conversamos no WhatsApp sobre o que está tomando mais tempo, custando caro em licenças ou fazendo você perder clientes.</p>
         </div>
         <div class="card">
-          <span class="step-num">PASSO 02</span>
-          <h3>Mostramos como fazer</h3>
-          <p>Explicamos em português simples como a solução funciona na prática dentro da realidade da sua equipe.</p>
+          <span class="step-num" data-i18n="st2_num">PASSO 02</span>
+          <h3 data-i18n="st2_title">Mostramos como fazer</h3>
+          <p data-i18n="st2_desc">Explicamos em português simples se o ideal é desenvolver sob medida ou instalar uma alternativa open-source do GitHub na empresa.</p>
         </div>
         <div class="card">
-          <span class="step-num">PASSO 03</span>
-          <h3>Orçamento acessível</h3>
-          <p>Só falamos de valor depois de entender o que você precisa, desenhando um piloto enxuto que caiba no orçamento.</p>
+          <span class="step-num" data-i18n="st3_num">PASSO 03</span>
+          <h3 data-i18n="st3_title">Orçamento acessível</h3>
+          <p data-i18n="st3_desc">Só falamos de valor depois de entender o que você precisa, desenhando um piloto enxuto que caiba no orçamento.</p>
         </div>
         <div class="card">
-          <span class="step-num">PASSO 04</span>
-          <h3>No ar e validado</h3>
-          <p>Entregamos funcionando, testamos junto com você no celular e ajustamos cada detalhe no uso real.</p>
+          <span class="step-num" data-i18n="st4_num">PASSO 04</span>
+          <h3 data-i18n="st4_title">No ar e validado</h3>
+          <p data-i18n="st4_desc">Instalamos e configuramos 100% remoto para todo o Brasil, testamos junto com sua equipe e ajustamos no uso real.</p>
         </div>
       </div>
     </section>
 
-    <!-- Ecossistema -->
+    <!-- 04 · Ecossistema -->
     <section id="ecossistema">
       <div class="sec-head">
         <div>
-          <div class="eyebrow">03 · Caixa de ferramentas completa</div>
-          <h2>Diretórios, linguagens e plataformas disponíveis</h2>
+          <div class="eyebrow" data-i18n="s4_eyebrow">04 · Caixa de ferramentas completa</div>
+          <h2 data-i18n="s4_title">Diretórios, linguagens e plataformas disponíveis</h2>
         </div>
-        <p>Integrando código próprio, agentes modernos de IA, bancos de dados robustos e infraestrutura dedicada 24/7.</p>
+        <p data-i18n="s4_sub">Integrando código próprio, agentes modernos de IA, repositórios open-source líderes do GitHub e infraestrutura 24/7.</p>
       </div>
 
       <div class="grid-3">
         <div class="card">
-          <h3>IA &amp; Agentes Autônomos</h3>
+          <h3 data-i18n="ec1_title">IA &amp; Agentes Autônomos</h3>
           <div class="chips">
-            <span class="chip">Gemini API</span><span class="chip">Vercel AI SDK</span><span class="chip">RAG / pgvector</span><span class="chip">Tool Calling</span><span class="chip">Áudio &amp; Visão</span>
+            <span class="chip">Gemini API</span><span class="chip">Vercel AI SDK</span><span class="chip">RAG / pgvector</span><span class="chip">Tool Calling</span><span class="chip" data-i18n="chip_av">Áudio &amp; Visão</span>
           </div>
         </div>
         <div class="card">
-          <h3>WhatsApp &amp; Atendimento</h3>
+          <h3 data-i18n="ec2_title">WhatsApp &amp; Atendimento</h3>
           <div class="chips">
-            <span class="chip">Evolution API</span><span class="chip">Chatwoot</span><span class="chip">Debounce BullMQ</span><span class="chip">Handoff Humano</span>
+            <span class="chip">Evolution API</span><span class="chip">Chatwoot</span><span class="chip">Debounce BullMQ</span><span class="chip" data-i18n="chip_human">Handoff Humano</span>
           </div>
         </div>
         <div class="card">
-          <h3>Automação &amp; Integrações</h3>
+          <h3 data-i18n="ec3_title">Automação &amp; Integrações</h3>
           <div class="chips">
-            <span class="chip">n8n</span><span class="chip">APIs REST</span><span class="chip">Webhooks</span><span class="chip">Python</span><span class="chip">Cron &amp; Filas</span>
+            <span class="chip">n8n</span><span class="chip">APIs REST</span><span class="chip">Webhooks</span><span class="chip">Python</span><span class="chip" data-i18n="chip_cron">Cron &amp; Filas</span>
           </div>
         </div>
         <div class="card">
-          <h3>Dados, Bancos &amp; BI</h3>
+          <h3 data-i18n="ec4_title">Dados, Bancos &amp; BI</h3>
           <div class="chips">
-            <span class="chip">PostgreSQL</span><span class="chip">SQL Server</span><span class="chip">Oracle</span><span class="chip">Databricks</span><span class="chip">Pentaho</span>
+            <span class="chip">PostgreSQL</span><span class="chip">SQL Server</span><span class="chip">Oracle</span><span class="chip">Databricks</span><span class="chip">Metabase</span>
           </div>
         </div>
         <div class="card">
-          <h3>Sites &amp; Aplicações Web</h3>
+          <h3 data-i18n="ec5_title">Sites &amp; Aplicações Web</h3>
           <div class="chips">
             <span class="chip">TypeScript</span><span class="chip">Node.js / Hono</span><span class="chip">React / Next.js</span><span class="chip">Astro</span><span class="chip">HTML5 / CSS3</span>
           </div>
         </div>
         <div class="card">
-          <h3>Infraestrutura &amp; Cloud</h3>
+          <h3 data-i18n="ec6_title">Self-Hosted &amp; Cloud</h3>
           <div class="chips">
-            <span class="chip">Docker Compose</span><span class="chip">Linux 24/7</span><span class="chip">Redis</span><span class="chip">AWS</span><span class="chip">OCI</span>
+            <span class="chip">Docker Compose</span><span class="chip">Linux 24/7</span><span class="chip">Caddy / HTTPS</span><span class="chip">AWS</span><span class="chip">OCI</span>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Sobre / Credenciais Reais -->
+    <!-- 05 · Sobre / Credenciais Reais -->
     <section id="sobre">
       <div class="sec-head">
         <div>
-          <div class="eyebrow">04 · Quem constrói com você</div>
-          <h2>Base sólida em tecnologia, agora focada no seu negócio</h2>
+          <div class="eyebrow" data-i18n="s5_eyebrow">05 · Quem constrói com você</div>
+          <h2 data-i18n="s5_title">Base sólida em tecnologia, agora focada no seu negócio</h2>
         </div>
-        <p>Mais de uma década trabalhando com dados críticos e sistemas corporativos, trazendo essa bagagem para empresas locais com projetos práticos e acessíveis.</p>
+        <p data-i18n="s5_sub">Mais de uma década trabalhando com dados críticos e sistemas corporativos, trazendo essa bagagem para empresas de todo o Brasil com projetos práticos e acessíveis.</p>
       </div>
 
       <div class="timeline">
         <div class="tl-item">
-          <div class="tl-when">12+ ANOS EM TI</div>
+          <div class="tl-when" data-i18n="tl1_when">12+ ANOS EM TI</div>
           <div>
-            <h3>Engenharia de Dados, BI &amp; Sistemas Corporativos</h3>
-            <p>Atuação em operações de saúde, logística e tecnologia (incluindo Unimed CNU, Hospital Angelina Caron, MedSul Saúde e Sisteplan), construindo pipelines, bancos de dados e automações que não podem parar.</p>
+            <h3 data-i18n="tl1_title">Engenharia de Dados, BI &amp; Sistemas Corporativos</h3>
+            <p data-i18n="tl1_desc">Atuação em operações de saúde, logística e tecnologia (incluindo Unimed CNU, Hospital Angelina Caron, MedSul Saúde e Sisteplan), construindo pipelines, bancos de dados e automações que não podem parar.</p>
           </div>
         </div>
         <div class="tl-item">
-          <div class="tl-when">CERTIFICAÇÕES</div>
+          <div class="tl-when" data-i18n="tl2_when">CERTIFICAÇÕES</div>
           <div>
             <h3>AWS Certified Solutions Architect · Databricks · Oracle Cloud</h3>
-            <p>Arquitetura de nuvem, segurança e modelagem de dados aplicadas para entregar soluções rápidas, seguras e de baixo custo mensal para PMEs.</p>
+            <p data-i18n="tl2_desc">Arquitetura de nuvem, segurança e modelagem de dados aplicadas para entregar soluções rápidas, seguras e de baixo custo mensal para PMEs.</p>
           </div>
         </div>
         <div class="tl-item">
-          <div class="tl-when">ATENDIMENTO LOCAL</div>
+          <div class="tl-when" data-i18n="tl3_when">100% REMOTO</div>
           <div>
             <h3>TM Tech &amp; AI · CNPJ 60.532.999/0001-41</h3>
-            <p>Atendimento presencial em Nanuque-MG e polo regional (Serra dos Aimorés, Carlos Chagas, Montanha e Teixeira de Freitas) e remoto para todo o Brasil — direto com o Thassys Meira.</p>
+            <p data-i18n="tl3_desc">Atendimento 100% remoto para empresas de todo o Brasil — direto com o Thassys Meira, do diagnóstico e implantação no seu servidor até o treinamento da equipe.</p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Contato + Formulário de Urgência -->
+    <!-- 06 · Contato + Formulário de Urgência -->
     <section id="contato">
       <div class="contact-wrap">
         <div>
-          <div class="eyebrow">05 · Vamos conversar</div>
-          <h2 style="font-size:clamp(1.6rem,2.8vw,2.2rem);line-height:1.15;margin-bottom:12px;">O que você precisa resolver com mais urgência no momento?</h2>
-          <p style="color:var(--muted);font-size:0.95rem;">
-            Mande uma mensagem direto no nosso WhatsApp oficial ou acompanhe nossas atualizações no Instagram e no Facebook. Respondemos rápido e te dizemos com transparência como resolver.
+          <div class="eyebrow" data-i18n="s6_eyebrow">06 · Vamos conversar</div>
+          <h2 data-i18n="s6_title" style="font-size:clamp(1.6rem,2.8vw,2.2rem);line-height:1.15;margin-bottom:12px;">O que você precisa resolver com mais urgência no momento?</h2>
+          <p data-i18n="s6_sub" style="color:var(--muted);font-size:0.95rem;">
+            Mande uma mensagem direto no nosso WhatsApp oficial ou acompanhe nossas atualizações no Instagram e no Facebook. Atendemos 100% remoto em todo o Brasil e te dizemos com transparência como resolver.
           </p>
 
           <div class="contact-links">
-            <a class="contact-row" href="https://wa.me/5533998431895?text=Ol%C3%A1%20Thassys%2C%20vim%20pelo%20site%20e%20gostaria%20de%20conversar%20sobre%20o%20que%20preciso." target="_blank" rel="noopener">
+            <a class="contact-row" data-wa-key="waContactText" href="https://wa.me/5533998431895?text=Ol%C3%A1%20Thassys%2C%20vim%20pelo%20site%20e%20gostaria%20de%20conversar%20sobre%20o%20que%20preciso." target="_blank" rel="noopener">
               <div>
-                <small>WhatsApp Oficial</small>
+                <small data-i18n="ct_wa_lbl">WhatsApp Oficial</small>
                 <strong>+55 33 99843-1895</strong>
               </div>
-              <span class="mono" style="color:var(--emerald);">Abrir →</span>
+              <span class="mono" data-i18n="ct_wa_act" style="color:var(--emerald);">Abrir →</span>
             </a>
 
             <a class="contact-row" href="https://www.instagram.com/tmtecinfo/" target="_blank" rel="noopener">
               <div>
-                <small>Instagram Oficial</small>
+                <small data-i18n="ct_ig_lbl">Instagram Oficial</small>
                 <strong>@tmtecinfo</strong>
               </div>
-              <span class="mono" style="color:var(--violet);">Seguir →</span>
+              <span class="mono" data-i18n="ct_follow" style="color:var(--violet);">Seguir →</span>
             </a>
 
             <a class="contact-row" href="https://www.facebook.com/profile.php?id=61596633302588" target="_blank" rel="noopener">
               <div>
-                <small>Facebook Oficial</small>
-                <strong>TM Tech no Facebook</strong>
+                <small data-i18n="ct_fb_lbl">Facebook Oficial</small>
+                <strong data-i18n="ct_fb_val">TM Tech no Facebook</strong>
               </div>
-              <span class="mono" style="color:var(--cyan);">Seguir →</span>
+              <span class="mono" data-i18n="ct_follow" style="color:var(--cyan);">Seguir →</span>
             </a>
 
             <a class="contact-row" href="https://tmtecinfo.github.io/" target="_blank" rel="noopener">
               <div>
-                <small>Site Oficial</small>
+                <small data-i18n="ct_site_lbl">Site Oficial</small>
                 <strong>tmtecinfo.github.io</strong>
               </div>
-              <span class="mono" style="color:var(--muted);">Online ✓</span>
+              <span class="mono" data-i18n="ct_site_act" style="color:var(--muted);">Online ✓</span>
             </a>
           </div>
         </div>
 
         <form class="form-box" onsubmit="return sendToWhatsapp(event)">
-          <h3 style="margin-bottom:14px;">Direto para o WhatsApp</h3>
+          <h3 data-i18n="form_title" style="margin-bottom:14px;">Direto para o WhatsApp</h3>
           <div class="field">
-            <label for="f-name">Seu nome</label>
-            <input id="f-name" type="text" placeholder="Ex.: João Silva" required />
+            <label for="f-name" data-i18n="form_name_lbl">Seu nome</label>
+            <input id="f-name" type="text" data-i18n-placeholder="form_name_ph" placeholder="Ex.: João Silva" required />
           </div>
           <div class="field">
-            <label for="f-biz">Estabelecimento / Ramo</label>
-            <input id="f-biz" type="text" placeholder="Ex.: Clínica Odontológica / Loja / Oficina" required />
+            <label for="f-biz" data-i18n="form_biz_lbl">Empresa / Ramo</label>
+            <input id="f-biz" type="text" data-i18n-placeholder="form_biz_ph" placeholder="Ex.: Clínica / Escritório / Loja / Indústria" required />
           </div>
           <div class="field">
-            <label for="f-need">O que você precisa resolver com mais urgência?</label>
-            <textarea id="f-need" rows="3" placeholder="Ex.: Responder clientes no WhatsApp fora do horário e organizar agenda, fazer um site ou automatizar planilhas..." required></textarea>
+            <label for="f-need" data-i18n="form_need_lbl">O que você precisa resolver ou instalar com mais urgência?</label>
+            <textarea id="f-need" rows="3" data-i18n-placeholder="form_need_ph" placeholder="Ex.: Bot no WhatsApp, servidor de assinatura digital, leitor de PDF interno, site ou automação..." required></textarea>
           </div>
-          <button type="submit" class="btn btn-primary" style="width:100%;">Enviar para o WhatsApp (+55 33 99843-1895)</button>
+          <button type="submit" class="btn btn-primary" style="width:100%;" data-i18n="form_submit">Enviar para o WhatsApp (+55 33 99843-1895)</button>
         </form>
       </div>
     </section>
@@ -1061,29 +1203,447 @@
 
   <footer>
     <div class="container foot-inner">
-      <div>
-        <strong>TM Tech &amp; AI</strong> · Thassys Souto Meira Tecnologia da Informação Ltda · CNPJ 60.532.999/0001-41 · Nanuque-MG e Brasil
+      <div data-i18n-html="footer_text">
+        <strong>TM Tech &amp; AI</strong> · Thassys Souto Meira Tecnologia da Informação Ltda · CNPJ 60.532.999/0001-41 · Atendimento 100% remoto para todo o Brasil
       </div>
       <div class="foot-links">
         <a href="https://wa.me/5533998431895" target="_blank" rel="noopener">WhatsApp</a>
         <a href="https://www.instagram.com/tmtecinfo/" target="_blank" rel="noopener">Instagram</a>
         <a href="https://www.facebook.com/profile.php?id=61596633302588" target="_blank" rel="noopener">Facebook</a>
-        <a href="#top">Topo ↑</a>
+        <a href="#top" data-i18n="footer_top">Topo ↑</a>
       </div>
     </div>
   </footer>
 
-  <a class="wa-float" href="https://wa.me/5533998431895?text=Ol%C3%A1%20Thassys%2C%20vim%20pelo%20site%20da%20TM%20Tech%20e%20preciso%20de%20ajuda%20com%20uma%20automa%C3%A7%C3%A3o." target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+  <a class="wa-float" data-wa-key="waFloatText" href="https://wa.me/5533998431895?text=Ol%C3%A1%20Thassys%2C%20vim%20pelo%20site%20da%20TM%20Tech%20e%20preciso%20de%20ajuda%20com%20uma%20automa%C3%A7%C3%A3o." target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
     WhatsApp · +55 33 99843-1895
   </a>
 
   <script>
+    var I18N = {
+      pt: {
+        htmlLang: 'pt-BR',
+        pageTitle: 'TM Tech & AI | Automação, IA, Sites, Dados & Open-Source Sob Medida',
+        waHeaderText: 'Olá Thassys, vim pelo site da TM Tech e quero conversar sobre o que preciso aqui.',
+        waHeroText: 'Olá Thassys, quero contar o que preciso automatizar ou instalar aqui na minha empresa.',
+        waOssText: 'Olá Thassys, quero saber sobre instalação de programas open-source do GitHub no servidor da minha empresa.',
+        waContactText: 'Olá Thassys, vim pelo site e gostaria de conversar sobre o que preciso.',
+        waFloatText: 'Olá Thassys, vim pelo site da TM Tech e preciso de ajuda com uma automação.',
+        formMsgPrefix: 'Olá Thassys! Sou {name} ({biz}). Vi o site da TM Tech e o que preciso resolver com mais urgência no momento é: {need}',
+        brand_sub: 'Automação · IA · GitHub · Dados',
+        nav_solutions: 'Soluções',
+        nav_oss: 'Open-Source',
+        nav_how: 'Como funciona',
+        nav_stack: 'Ecossistema',
+        nav_about: 'Sobre',
+        nav_contact: 'Contato',
+        nav_wa: 'Falar no WhatsApp',
+        hero_pill: 'Disponível para novos projetos · 100% Remoto para todo o Brasil',
+        hero_title: 'Você diz o que precisa.<br /><span class="grad">A gente automatiza e coloca no ar.</span>',
+        hero_lead: 'Na <strong>TM Tech &amp; AI</strong> atendemos empresas de todo o Brasil de forma 100% remota — unindo Inteligência Artificial, automação, sites, dados e a instalação dos <strong>melhores softwares open-source do GitHub</strong> rodando no servidor da sua empresa, com projeto enxuto e sob medida.',
+        hero_cta_primary: 'Contar o que preciso no WhatsApp',
+        hero_cta_secondary: 'Ver ferramentas GitHub & IA →',
+        meta_1: '100% Remoto · Todo o Brasil',
+        meta_2: 'Alternativas Open-Source no Seu Servidor',
+        meta_3: '12+ anos em TI, Dados & IA',
+        console_path: 'tm-tech-os / remoto_brasil',
+        pipe_1: 'WhatsApp IA 24h',
+        pipe_2: 'Automações & APIs',
+        pipe_3: 'Open-Source GitHub',
+        pipe_4: 'Sites & Sistemas',
+        pipe_5: 'Dados & BI',
+        console_box_label: 'DO GARGALO À ENTREGA',
+        console_box_strong: 'Piloto Enxuto',
+        mini_1_title: 'Remoto',
+        mini_1_sub: 'Todo o Brasil',
+        mini_2_title: 'Self-Hosted',
+        mini_2_sub: 'No servidor da empresa',
+        mini_3_title: 'Sob medida',
+        mini_3_sub: 'Sem pacote engessado',
+        stat_1_val: '12+ anos',
+        stat_1_desc: 'de experiência real em TI, bancos de dados, BI e automação em operações críticas',
+        stat_2_val: '100% Remoto',
+        stat_2_desc: 'atendemos empresas de qualquer estado do Brasil com implantação rápida e acompanhamento online',
+        stat_3_val: 'Open-Source',
+        stat_3_desc: 'instalamos alternativas gratuitas do GitHub (PDF, assinatura, CRM, nuvem) no seu próprio servidor',
+        stat_4_val: 'Direto',
+        stat_4_desc: 'sem intermediários: você conversa direto com quem projeta, configura e coloca para rodar',
+        s1_eyebrow: '01 · Tudo do universo de automação & IA',
+        s1_title: 'O que podemos construir para o seu negócio',
+        s1_sub: 'Não vendemos pacote fechado igual para todo mundo. Primeiro entendemos sua rotina — depois montamos ou implantamos exatamente o que resolve sua urgência.',
+        c1_badge: 'Atendimento',
+        c1_title: 'Agentes de IA & WhatsApp 24/7',
+        c1_desc: 'Atendimento humanizado que entende texto, áudio e imagem, responde fora do horário, tira dúvidas e transfere para você no momento certo.',
+        chip_audio: 'Áudio Nativo',
+        c2_badge: 'Servidor Próprio',
+        c2_title: 'Alternativas Open-Source (GitHub)',
+        c2_desc: 'Encontramos, instalamos e deixamos rodando na sua empresa programas open-source usados no mundo todo: assinatura digital, leitor/editor de PDF, CRM e nuvem.',
+        c3_badge: 'Fluxos',
+        c3_title: 'Automações, Integrações & APIs',
+        c3_desc: 'Ligamos planilhas, formulários, bancos de dados, sistemas internos e alertas no WhatsApp para eliminar trabalho manual repetitivo.',
+        c4_badge: 'Presença Digital',
+        c4_title: 'Sites & Landing Pages Profissionais',
+        c4_desc: 'Páginas rápidas, modernas e responsivas focadas em transformar visitantes do Google, WhatsApp e redes sociais em pedidos reais.',
+        chip_conv: 'Alta Conversão',
+        chip_wadir: 'WhatsApp Direto',
+        c5_badge: 'Software',
+        c5_title: 'Sistemas Web & Ferramentas Internas',
+        c5_desc: 'Sistemas sob medida para controle de pedidos, orçamentos, estoque, clientes, rotinas financeiras ou portais internos da equipe.',
+        c6_badge: 'Analytics',
+        c6_title: 'Engenharia de Dados, BI & Dashboards',
+        c6_desc: 'Organizamos dados espalhados em SQL Server, Oracle, PostgreSQL ou Excel em painéis claros para acompanhar vendas, custos e metas.',
+        c7_badge: 'Equipe',
+        c7_title: 'Inbox Unificada & CRM (Chatwoot)',
+        c7_desc: 'Organize todas as conversas do WhatsApp, Instagram e Facebook em um só painel: acompanhe a IA trabalhando e assuma com 1 clique.',
+        chip_handoff: 'Handoff 1-Clique',
+        chip_hist: 'Histórico',
+        c8_badge: 'Captação',
+        c8_title: 'Automação de Redes & Agenda',
+        c8_desc: 'Respostas automáticas em DM e comentários, agendamentos online sem conflito, lembretes anti-falta e fluxos de reativação de clientes.',
+        c9_badge: 'Começo Enxuto',
+        c9_title: 'Projeto Piloto Sob Medida',
+        c9_desc: 'Precisa de algo diferente ou quer começar pequeno? Montamos primeiro um piloto enxuto para provar resultado rápido antes de expandir.',
+        chip_fast: 'Entrega Rápida',
+        chip_lean: 'Escopo Enxuto',
+        chip_demand: 'Sob Demanda',
+        s2_eyebrow: '02 · Alternativas Open-Source (GitHub) · Self-Hosted',
+        s2_title: 'Principais programas do GitHub instalados rodando na sua empresa',
+        s2_sub: 'Buscamos os repositórios open-source mais usados e baixados do mundo e entregamos rodando no servidor da sua empresa ou VPS privada — sem pagar mensalidade cara por usuário e com os dados 100% seus.',
+        oss1_badge: 'Documentos',
+        oss1_replaces: 'Substitui DocuSign / Clicksign',
+        oss1_title: 'Assinatura Digital no Seu Servidor',
+        oss1_desc: 'Crie modelos de contrato, envie links para o cliente assinar pelo celular com trilha de auditoria e guarde tudo na empresa, sem limite de envelopes.',
+        chip_audit: 'Auditoria & PDF',
+        oss2_badge: 'PDFs & Arquivo',
+        oss2_replaces: 'Substitui Adobe Acrobat / iLovePDF',
+        oss2_title: 'Leitor, Editor & Gestão de PDFs',
+        oss2_desc: 'Portal interno para juntar, dividir, converter, comprimir e pesquisar texto (OCR) em PDFs, contratos e notas fiscais sem subir arquivo sensível para sites de terceiros.',
+        oss3_badge: 'Automação',
+        oss3_replaces: 'Substitui Zapier / Make',
+        oss3_title: 'Automações & Integrações 24/7',
+        oss3_desc: 'Conecte WhatsApp, planilhas, bancos de dados, APIs de pagamento, ERP e agentes de IA rodando no seu servidor sem cobrança por tarefa executada.',
+        oss4_badge: 'Vendas & Suporte',
+        oss4_replaces: 'Substitui Intercom / Pipedrive',
+        oss4_title: 'Atendimento Unificado & CRM',
+        oss4_desc: 'Caixa de entrada completa para WhatsApp, Instagram, Facebook e e-mail ligada a um CRM moderno para acompanhar funil, equipe e clientes sem taxa por atendente.',
+        oss5_badge: 'Nuvem & Equipe',
+        oss5_replaces: 'Substitui Google Drive / Notion',
+        oss5_title: 'Nuvem Privada, Docs & Acervo',
+        oss5_desc: 'Compartilhamento de pastas com controle de acesso, base de conhecimento interna da equipe e galeria organizada de fotos/vídeos no seu próprio armazenamento.',
+        oss6_badge: 'Gestão & Dados',
+        oss6_replaces: 'Substitui Power BI / Airtable / Calendly',
+        oss6_title: 'BI, Planilhas, Agenda & Alertas',
+        oss6_desc: 'Painéis gerenciais direto do seu banco de dados, tabelas colaborativas estilo planilha, agendamento de horários e monitoramento 24h dos serviços.',
+        oss_note_text: '<strong>Precisa de outra ferramenta?</strong> Pesquisamos o melhor projeto ativo no GitHub para a sua área, subimos em Docker com HTTPS, domínio seguro, usuário da sua equipe e backup automático — e ensinamos a usar.',
+        oss_note_cta: 'Pedir ferramenta open-source',
+        s3_eyebrow: '03 · Sem enrolação',
+        s3_title: 'Como trabalhamos juntos',
+        s3_sub: 'Você não precisa saber termos técnicos. Basta contar onde o atendimento ou a operação está travando hoje.',
+        st1_num: 'PASSO 01',
+        st1_title: 'Você conta a urgência',
+        st1_desc: 'Conversamos no WhatsApp sobre o que está tomando mais tempo, custando caro em licenças ou fazendo você perder clientes.',
+        st2_num: 'PASSO 02',
+        st2_title: 'Mostramos como fazer',
+        st2_desc: 'Explicamos em português simples se o ideal é desenvolver sob medida ou instalar uma alternativa open-source do GitHub na empresa.',
+        st3_num: 'PASSO 03',
+        st3_title: 'Orçamento acessível',
+        st3_desc: 'Só falamos de valor depois de entender o que você precisa, desenhando um piloto enxuto que caiba no orçamento.',
+        st4_num: 'PASSO 04',
+        st4_title: 'No ar e validado',
+        st4_desc: 'Instalamos e configuramos 100% remoto para todo o Brasil, testamos junto com sua equipe e ajustamos no uso real.',
+        s4_eyebrow: '04 · Caixa de ferramentas completa',
+        s4_title: 'Diretórios, linguagens e plataformas disponíveis',
+        s4_sub: 'Integrando código próprio, agentes modernos de IA, repositórios open-source líderes do GitHub e infraestrutura 24/7.',
+        ec1_title: 'IA & Agentes Autônomos',
+        chip_av: 'Áudio & Visão',
+        ec2_title: 'WhatsApp & Atendimento',
+        chip_human: 'Handoff Humano',
+        ec3_title: 'Automação & Integrações',
+        chip_cron: 'Cron & Filas',
+        ec4_title: 'Dados, Bancos & BI',
+        ec5_title: 'Sites & Aplicações Web',
+        ec6_title: 'Self-Hosted & Cloud',
+        s5_eyebrow: '05 · Quem constrói com você',
+        s5_title: 'Base sólida em tecnologia, agora focada no seu negócio',
+        s5_sub: 'Mais de uma década trabalhando com dados críticos e sistemas corporativos, trazendo essa bagagem para empresas de todo o Brasil com projetos práticos e acessíveis.',
+        tl1_when: '12+ ANOS EM TI',
+        tl1_title: 'Engenharia de Dados, BI & Sistemas Corporativos',
+        tl1_desc: 'Atuação em operações de saúde, logística e tecnologia (incluindo Unimed CNU, Hospital Angelina Caron, MedSul Saúde e Sisteplan), construindo pipelines, bancos de dados e automações que não podem parar.',
+        tl2_when: 'CERTIFICAÇÕES',
+        tl2_desc: 'Arquitetura de nuvem, segurança e modelagem de dados aplicadas para entregar soluções rápidas, seguras e de baixo custo mensal para PMEs.',
+        tl3_when: '100% REMOTO',
+        tl3_desc: 'Atendimento 100% remoto para empresas de todo o Brasil — direto com o Thassys Meira, do diagnóstico e implantação no seu servidor até o treinamento da equipe.',
+        s6_eyebrow: '06 · Vamos conversar',
+        s6_title: 'O que você precisa resolver com mais urgência no momento?',
+        s6_sub: 'Mande uma mensagem direto no nosso WhatsApp oficial ou acompanhe nossas atualizações no Instagram e no Facebook. Atendemos 100% remoto em todo o Brasil e te dizemos com transparência como resolver.',
+        ct_wa_lbl: 'WhatsApp Oficial',
+        ct_wa_act: 'Abrir →',
+        ct_ig_lbl: 'Instagram Oficial',
+        ct_fb_lbl: 'Facebook Oficial',
+        ct_fb_val: 'TM Tech no Facebook',
+        ct_follow: 'Seguir →',
+        ct_site_lbl: 'Site Oficial',
+        ct_site_act: 'Online ✓',
+        form_title: 'Direto para o WhatsApp',
+        form_name_lbl: 'Seu nome',
+        form_name_ph: 'Ex.: João Silva',
+        form_biz_lbl: 'Empresa / Ramo',
+        form_biz_ph: 'Ex.: Clínica / Escritório / Loja / Indústria',
+        form_need_lbl: 'O que você precisa resolver ou instalar com mais urgência?',
+        form_need_ph: 'Ex.: Bot no WhatsApp, servidor de assinatura digital, leitor de PDF interno, site ou automação...',
+        form_submit: 'Enviar para o WhatsApp (+55 33 99843-1895)',
+        footer_text: '<strong>TM Tech &amp; AI</strong> · Thassys Souto Meira Tecnologia da Informação Ltda · CNPJ 60.532.999/0001-41 · Atendimento 100% remoto para todo o Brasil',
+        footer_top: 'Topo ↑'
+      },
+      en: {
+        htmlLang: 'en',
+        pageTitle: 'TM Tech & AI | Automation, AI Agents, Websites, Data & Self-Hosted Open-Source',
+        waHeaderText: 'Hi Thassys, I visited the TM Tech website and would like to talk about what my business needs.',
+        waHeroText: 'Hi Thassys, I want to share what we need to automate or deploy on our company server.',
+        waOssText: 'Hi Thassys, I want to learn about deploying open-source GitHub tools on our company server.',
+        waContactText: 'Hi Thassys, I came from your website and would like to discuss a project.',
+        waFloatText: 'Hi Thassys, I visited the TM Tech site and need help with automation.',
+        formMsgPrefix: 'Hi Thassys! I am {name} ({biz}). I visited TM Tech and my most urgent need right now is: {need}',
+        brand_sub: 'Automation · AI · GitHub · Data',
+        nav_solutions: 'Solutions',
+        nav_oss: 'Open-Source',
+        nav_how: 'How it works',
+        nav_stack: 'Tech Stack',
+        nav_about: 'About',
+        nav_contact: 'Contact',
+        nav_wa: 'Chat on WhatsApp',
+        hero_pill: 'Open for new projects · 100% Remote across Brazil & Worldwide',
+        hero_title: 'You tell us what you need.<br /><span class="grad">We automate and ship it live.</span>',
+        hero_lead: 'At <strong>TM Tech &amp; AI</strong> we serve businesses 100% remotely across Brazil and beyond — combining AI agents, workflow automation, web apps, data engineering, and <strong>top open-source GitHub tools</strong> installed right on your company server.',
+        hero_cta_primary: 'Describe your need on WhatsApp',
+        hero_cta_secondary: 'Explore GitHub & AI tools →',
+        meta_1: '100% Remote · All of Brazil',
+        meta_2: 'Open-Source Tools on Your Server',
+        meta_3: '12+ Years in IT, Data & AI',
+        console_path: 'tm-tech-os / remote_delivery',
+        pipe_1: 'WhatsApp AI 24/7',
+        pipe_2: 'Automations & APIs',
+        pipe_3: 'GitHub Open-Source',
+        pipe_4: 'Sites & Web Apps',
+        pipe_5: 'Data & BI',
+        console_box_label: 'FROM BOTTLENECK TO LIVE',
+        console_box_strong: 'Lean Pilot',
+        mini_1_title: '100% Remote',
+        mini_1_sub: 'Nationwide delivery',
+        mini_2_title: 'Self-Hosted',
+        mini_2_sub: 'On your own server',
+        mini_3_title: 'Tailored',
+        mini_3_sub: 'No rigid packages',
+        stat_1_val: '12+ years',
+        stat_1_desc: 'hands-on experience in enterprise IT, databases, BI, and mission-critical automation',
+        stat_2_val: '100% Remote',
+        stat_2_desc: 'serving companies anywhere in Brazil with fast remote setup and continuous support',
+        stat_3_val: 'Open-Source',
+        stat_3_desc: 'we deploy trusted GitHub software (e-sign, PDF tools, CRM, private cloud) on your own infrastructure',
+        stat_4_val: 'Direct',
+        stat_4_desc: 'no middlemen: work directly with the engineer designing and deploying your system',
+        s1_eyebrow: '01 · Full automation, AI & self-hosted ecosystem',
+        s1_title: 'What we can build for your business',
+        s1_sub: 'No one-size-fits-all templates. First we understand your daily bottleneck — then we build or self-host exactly what solves it.',
+        c1_badge: 'Customer Care',
+        c1_title: 'AI Agents & 24/7 WhatsApp',
+        c1_desc: 'Natural assistant that understands text, voice notes, and images, answers after hours, and hands off to your team at the right moment.',
+        chip_audio: 'Native Audio',
+        c2_badge: 'Your Server',
+        c2_title: 'Open-Source GitHub Deployments',
+        c2_desc: 'We source, configure, and keep top open-source GitHub software running inside your company: e-signatures, PDF suite, CRM, and private cloud.',
+        c3_badge: 'Workflows',
+        c3_title: 'Automations, Integrations & APIs',
+        c3_desc: 'Connect spreadsheets, forms, databases, internal ERPs, and WhatsApp alerts to eliminate repetitive manual work.',
+        c4_badge: 'Web Presence',
+        c4_title: 'Websites & High-Speed Landing Pages',
+        c4_desc: 'Fast, responsive pages engineered to turn Google, WhatsApp, and social visitors into qualified leads.',
+        chip_conv: 'High Conversion',
+        chip_wadir: 'Direct WhatsApp',
+        c5_badge: 'Software',
+        c5_title: 'Custom Web Apps & Internal Portals',
+        c5_desc: 'Tailored web systems for orders, quotes, inventory, customer portals, and internal team workflows.',
+        c6_badge: 'Analytics',
+        c6_title: 'Data Engineering, BI & Dashboards',
+        c6_desc: 'Unify scattered data from SQL Server, Oracle, PostgreSQL, or Excel into clear dashboards for sales, costs, and KPIs.',
+        c7_badge: 'Team Inbox',
+        c7_title: 'Unified Omnichannel Inbox (Chatwoot)',
+        c7_desc: 'Bring WhatsApp, Instagram, and Facebook conversations into one dashboard where you monitor the AI and take over with 1 click.',
+        chip_handoff: '1-Click Handoff',
+        chip_hist: 'Full History',
+        c8_badge: 'Growth',
+        c8_title: 'Social Automation & Scheduling',
+        c8_desc: 'Automated DM and comment replies, conflict-free booking workflows, no-show reminders, and lead reactivation.',
+        c9_badge: 'Lean Start',
+        c9_title: 'Tailored Pilot Project',
+        c9_desc: 'Need something custom or want to start small? We launch a lean pilot first to prove real value fast before scaling.',
+        chip_fast: 'Fast Delivery',
+        chip_lean: 'Lean Scope',
+        chip_demand: 'On Demand',
+        s2_eyebrow: '02 · GitHub Open-Source Alternatives · Self-Hosted',
+        s2_title: 'Top GitHub open-source software deployed on your company server',
+        s2_sub: 'We curate the most downloaded, battle-tested open-source repositories on GitHub and deploy them on your company server or private VPS — cutting per-seat SaaS costs while keeping 100% ownership of your data.',
+        oss1_badge: 'Documents',
+        oss1_replaces: 'Replaces DocuSign / Clicksign',
+        oss1_title: 'Self-Hosted Digital Signatures',
+        oss1_desc: 'Create contract templates, send mobile-friendly signing links with full audit trails, and store signed PDFs in-house with zero per-envelope fees.',
+        chip_audit: 'Audit Trail & PDF',
+        oss2_badge: 'PDF & Archive',
+        oss2_replaces: 'Replaces Adobe Acrobat / iLovePDF',
+        oss2_title: 'Internal PDF Reader, Editor & OCR',
+        oss2_desc: 'Private portal to merge, split, convert, compress, and full-text OCR search contracts and invoices without uploading sensitive files to third-party websites.',
+        oss3_badge: 'Automation',
+        oss3_replaces: 'Replaces Zapier / Make',
+        oss3_title: '24/7 Workflows & Integrations',
+        oss3_desc: 'Connect WhatsApp, spreadsheets, databases, payment APIs, ERPs, and AI agents on your own server with no per-task pricing.',
+        oss4_badge: 'Sales & Support',
+        oss4_replaces: 'Replaces Intercom / Pipedrive',
+        oss4_title: 'Unified Support Inbox & CRM',
+        oss4_desc: 'Complete omnichannel inbox for WhatsApp, Instagram, Facebook, and email paired with a modern sales pipeline CRM — zero per-agent seat fees.',
+        oss5_badge: 'Cloud & Docs',
+        oss5_replaces: 'Replaces Google Drive / Notion',
+        oss5_title: 'Private Cloud, Docs & Media Vault',
+        oss5_desc: 'Company file sharing with granular permissions, internal team wiki, and organized photo/video management on your own storage.',
+        oss6_badge: 'BI & Ops',
+        oss6_replaces: 'Replaces Power BI / Airtable / Calendly',
+        oss6_title: 'BI, Spreadsheets, Booking & Uptime',
+        oss6_desc: 'Executive dashboards directly over your SQL database, spreadsheet-style no-code tables, online scheduling, and 24/7 server monitoring alerts.',
+        oss_note_text: '<strong>Need another tool?</strong> We research the best maintained GitHub repository for your workflow, deploy it with Docker, HTTPS, secure domain, team logins, and automated backups — plus onboarding for your staff.',
+        oss_note_cta: 'Request open-source setup',
+        s3_eyebrow: '03 · Clear & transparent',
+        s3_title: 'How we work together',
+        s3_sub: 'No tech jargon required. Just tell us where customer care, manual tasks, or software costs are slowing you down.',
+        st1_num: 'STEP 01',
+        st1_title: 'Share your urgent need',
+        st1_desc: 'We chat on WhatsApp about what wastes time, costs too much in SaaS licenses, or makes you lose leads.',
+        st2_num: 'STEP 02',
+        st2_title: 'We map the best path',
+        st2_desc: 'We explain in plain language whether a custom build or a self-hosted GitHub tool fits your operation best.',
+        st3_num: 'STEP 03',
+        st3_title: 'Accessible scope & quote',
+        st3_desc: 'We only discuss pricing after understanding your real workflow, designing a lean pilot that fits your budget.',
+        st4_num: 'STEP 04',
+        st4_title: 'Live & validated',
+        st4_desc: 'Deployed 100% remotely anywhere in Brazil, tested alongside your team and refined in real daily use.',
+        s4_eyebrow: '04 · Complete toolbox',
+        s4_title: 'Directories, languages & platforms available',
+        s4_sub: 'Combining custom code, modern AI agents, leading GitHub open-source stacks, and 24/7 infrastructure.',
+        ec1_title: 'AI & Autonomous Agents',
+        chip_av: 'Audio & Vision',
+        ec2_title: 'WhatsApp & Messaging',
+        chip_human: 'Human Handoff',
+        ec3_title: 'Automation & Integrations',
+        chip_cron: 'Cron & Queues',
+        ec4_title: 'Data, Databases & BI',
+        ec5_title: 'Websites & Web Apps',
+        ec6_title: 'Self-Hosted & Cloud',
+        s5_eyebrow: '05 · Who builds with you',
+        s5_title: 'Solid engineering background focused on your business',
+        s5_sub: 'Over a decade running mission-critical data pipelines and enterprise systems — now applied to practical, affordable remote projects for SMBs.',
+        tl1_when: '12+ YEARS IN IT',
+        tl1_title: 'Data Engineering, BI & Enterprise Systems',
+        tl1_desc: 'Experience across healthcare, logistics, and tech operations (including Unimed CNU, Hospital Angelina Caron, MedSul Saúde, and Sisteplan), building reliable data pipelines and automations.',
+        tl2_when: 'CERTIFICATIONS',
+        tl2_desc: 'Cloud architecture, security, and data modeling applied to deliver fast, secure, low-monthly-cost systems.',
+        tl3_when: '100% REMOTE',
+        tl3_desc: '100% remote delivery across Brazil — directly with Thassys Meira, from architecture and server deployment to team onboarding.',
+        s6_eyebrow: '06 · Let us talk',
+        s6_title: 'What is your most urgent priority right now?',
+        s6_sub: 'Send us a message on our official WhatsApp or follow us on Instagram and Facebook. We operate 100% remotely across Brazil and will show you transparently how to solve it.',
+        ct_wa_lbl: 'Official WhatsApp',
+        ct_wa_act: 'Open →',
+        ct_ig_lbl: 'Official Instagram',
+        ct_fb_lbl: 'Official Facebook',
+        ct_fb_val: 'TM Tech on Facebook',
+        ct_follow: 'Follow →',
+        ct_site_lbl: 'Official Website',
+        ct_site_act: 'Online ✓',
+        form_title: 'Direct to WhatsApp',
+        form_name_lbl: 'Your name',
+        form_name_ph: 'e.g. Alex Silva',
+        form_biz_lbl: 'Company / Industry',
+        form_biz_ph: 'e.g. Clinic / Law Firm / Retail / Logistics',
+        form_need_lbl: 'What do you need to solve or deploy most urgently?',
+        form_need_ph: 'e.g. WhatsApp AI bot, internal digital signature server, PDF tool, website, or workflow automation...',
+        form_submit: 'Send via WhatsApp (+55 33 99843-1895)',
+        footer_text: '<strong>TM Tech &amp; AI</strong> · Thassys Souto Meira Tecnologia da Informação Ltda · CNPJ 60.532.999/0001-41 · 100% Remote across Brazil',
+        footer_top: 'Top ↑'
+      }
+    };
+
+    var currentLang = 'pt';
+
+    function setLang(lang) {
+      if (lang !== 'pt' && lang !== 'en') lang = 'pt';
+      currentLang = lang;
+      var dict = I18N[lang];
+
+      document.documentElement.lang = dict.htmlLang;
+      document.title = dict.pageTitle;
+
+      var nodes = document.querySelectorAll('[data-i18n]');
+      for (var i = 0; i < nodes.length; i++) {
+        var key = nodes[i].getAttribute('data-i18n');
+        if (dict[key] !== undefined) nodes[i].textContent = dict[key];
+      }
+
+      var htmlNodes = document.querySelectorAll('[data-i18n-html]');
+      for (var j = 0; j < htmlNodes.length; j++) {
+        var hkey = htmlNodes[j].getAttribute('data-i18n-html');
+        if (dict[hkey] !== undefined) htmlNodes[j].innerHTML = dict[hkey];
+      }
+
+      var phNodes = document.querySelectorAll('[data-i18n-placeholder]');
+      for (var k = 0; k < phNodes.length; k++) {
+        var pkey = phNodes[k].getAttribute('data-i18n-placeholder');
+        if (dict[pkey] !== undefined) phNodes[k].setAttribute('placeholder', dict[pkey]);
+      }
+
+      var waNodes = document.querySelectorAll('[data-wa-key]');
+      for (var m = 0; m < waNodes.length; m++) {
+        var wkey = waNodes[m].getAttribute('data-wa-key');
+        if (dict[wkey]) {
+          waNodes[m].setAttribute('href', 'https://wa.me/5533998431895?text=' + encodeURIComponent(dict[wkey]));
+        }
+      }
+
+      var btns = document.querySelectorAll('.lang-btn');
+      for (var b = 0; b < btns.length; b++) {
+        var active = btns[b].getAttribute('data-lang') === lang;
+        btns[b].classList.toggle('active', active);
+        btns[b].setAttribute('aria-pressed', active ? 'true' : 'false');
+      }
+
+      try { localStorage.setItem('tm_lang', lang); } catch (_) {}
+    }
+
+    (function initLang() {
+      var btns = document.querySelectorAll('.lang-btn');
+      for (var i = 0; i < btns.length; i++) {
+        btns[i].addEventListener('click', function () {
+          setLang(this.getAttribute('data-lang'));
+        });
+      }
+      var initial = 'pt';
+      try {
+        var params = new URLSearchParams(window.location.search);
+        var ql = params.get('lang');
+        if (ql === 'en' || ql === 'pt') initial = ql;
+        else {
+          var saved = localStorage.getItem('tm_lang');
+          if (saved === 'en' || saved === 'pt') initial = saved;
+        }
+      } catch (_) {}
+      setLang(initial);
+    })();
+
     function sendToWhatsapp(e) {
       e.preventDefault();
       var name = document.getElementById('f-name').value.trim();
       var biz = document.getElementById('f-biz').value.trim();
       var need = document.getElementById('f-need').value.trim();
-      var msg = 'Olá Thassys! Sou ' + name + ' (' + biz + '). Vi o site da TM Tech e o que preciso resolver com mais urgência no momento é: ' + need;
+      var tpl = I18N[currentLang].formMsgPrefix;
+      var msg = tpl.replace('{name}', name).replace('{biz}', biz).replace('{need}', need);
       window.open('https://wa.me/5533998431895?text=' + encodeURIComponent(msg), '_blank', 'noopener');
       return false;
     }
